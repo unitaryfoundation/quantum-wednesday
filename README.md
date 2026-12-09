@@ -8,7 +8,7 @@ We encourage questions, and engagement from community members, but listening in 
 Hope to see you there!
 
 
-If you're interested in giving a talk, please get in contact with a Unitary Foundation staff member if you have any questions, otherwise use the [sign up form](https://airtable.com/shrHy03c3aQWc7Amk)!
+If you're interested in giving a talk, please get in contact with a Unitary Foundation staff member to be invited and then use [this form](https://airtable.com/appMUTGPiTuWoBKzc/pagcjGsyuJx5E72cR/form) to sign up! The Unitary Foundation staff member will provide you with a password to access the form.
 
 
 ## Meetings
